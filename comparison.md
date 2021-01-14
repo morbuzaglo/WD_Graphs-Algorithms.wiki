@@ -15,4 +15,7 @@ Tested on:
 ### connected components results for all graphs 
 ![](https://github.com/morbuzaglo/OOP---Python/blob/main/data/connected%20coomponents.png)
 ### connected component results for all graphs 
-![](https://github.com/morbuzaglo/OOP---Python/blob/main/data/shortets_paths.png)
+![](https://github.com/morbuzaglo/OOP---Python/blob/main/data/connected%20coomponent.png)
+### numirical results for all graphs
+![](https://github.com/morbuzaglo/OOP---Python/blob/main/data/results.png) 
+
