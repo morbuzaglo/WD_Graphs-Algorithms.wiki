@@ -19,7 +19,7 @@ Tested on:
 ### numirical results for all graphs
 ![](https://github.com/morbuzaglo/OOP---Python/blob/main/data/results.png) 
 
-### Explanations:
+## Explanations:
 1. note that the time complexity of Dijkstra in python for some reason grows dramatically at the bigger graphs while at java ( note running the same algorithm ) took only a couple of milliseconds - I think its because python is for big data structures but isn't accustomed to run heavy algorthims on such big data structures)
 2. networkx dont have any functions for connected component 
 3. time complexity of java on connected components and component is the same its a mere finding the biggest array in connected components 
