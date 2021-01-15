@@ -7,7 +7,7 @@ Tested on:
 
 * System type: 64-bit operating system, x64-based processor
 
-### This page shows the comparisons between Python, Java and Networkx.
+# This page shows the comparisons between Python, Java and Networkx.
 
 ## shortest path results for all graphs 
 ![](https://github.com/morbuzaglo/OOP---Python/blob/main/data/shortets_paths.png)
